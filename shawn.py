@@ -2,22 +2,36 @@ import tkinter as tk
 import time
 window = tk.Tk()
 window.geometry("800x500")
+count = 0
+
 
 #Starting Screen
 if True:
-    count = 0
-    test = tk.Canvas(window)
-    test.pack()
-    conbutton = tk.Button(window, text = "Continue", command = count += 1)
+    start = tk.Canvas(window)
+    start.pack()
+
+    def startcut():
+        start.itemconfig(id, text = "You are Lebron")
+        start.coords(id, 200, 150)
+        window.update()
+        time.sleep(3)
+
+        start.itemconfig(id, text = "You must defeat them all")
+        window.update()
+        time.sleep(3)
+
+        start.itemconfig(id, text = "Black Jesus is expecting you...")
+        window.update()
+        time.sleep(5)
+
+        start.destroy()
+        conbutton.destroy()
+    
+    conbutton = tk.Button(window, text = "Continue", command = startcut)
+    
+    id = start.create_text(150, 75, text="", font=("Arial", 25))
+    
     conbutton.pack()
-    if count == 0:
-        test.create_text(200, 100, text = "You Are LeBron", font = ("Arial", 20))
-    if count == 1:
-        test.delete("All")
-        test.create_text(200, 100, text = "You Must Defeat them ALL", font = ("Arial", 20))
-    if count == 2:
-        test.delete("All")
-        test.create_text(200, 100, text = "Good Luck", font = ("Arial", 20))
     
 
 
