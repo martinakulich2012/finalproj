@@ -1,30 +1,26 @@
 import tkinter as tk
-import time
-
-def replace_three_times():
-    # First replacement
-    canvas.itemconfig(text_id, text="First text")
-    root.update()      # force redraw
-    time.sleep(0.5)    # pause so you can see it
-
-    # Second replacement
-    canvas.itemconfig(text_id, text="Second text")
-    root.update()
-    time.sleep(0.5)
-
-    # Third replacement
-    canvas.itemconfig(text_id, text="Third text")
-    root.update()
-    time.sleep(0.5)
 
 root = tk.Tk()
+root.title("Grid example")
 
-canvas = tk.Canvas(root, width=300, height=150)
-canvas.pack()
+tk.Label(root, text="Name:").grid(
+    row=0, column=0, padx=5, pady=5, sticky="w"
+)
 
-text_id = canvas.create_text(150, 75, text="Original", font=("Arial", 20))
+name_entry = tk.Entry(root)
+name_entry.grid(
+    row=0, column=1, padx=5, pady=5, sticky="ew"
+)
 
-button = tk.Button(root, text="Replace 3 Times", command=replace_three_times)
-button.pack()
+tk.Label(root, text="Email:").grid(
+    row=1, column=0, padx=5, pady=5, sticky="w"
+)
+
+email_entry = tk.Entry(root)
+email_entry.grid(
+    row=1, column=1, padx=5, pady=5, sticky="ew"
+)
+
+root.columnconfigure(1, weight=1)
 
 root.mainloop()
