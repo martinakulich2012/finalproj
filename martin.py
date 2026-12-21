@@ -18,20 +18,16 @@ class character:
         lebron.exp = 0
 
     def shooting():
-        playerresult = random.randint(lebron.scoring, 250)
-        print(playerresult)
+        print(random.randint(lebron.scoring, 250))
     
     def defending():
-        playerresult = random.randint(lebron.defense, 250)
-        print(playerresult)
+        print(random.randint(lebron.defense, 250))
 
     def analyze():
-        playerresult = random.randint(lebron.physicals, 25)
-        print(playerresult)
+        print(random.randint(lebron.physicals, 25))
         #temporarily buff shooting stat until end of combat
     def stepback():
-        playerresult = random.randint(lebron.agility, 250)
-        print(playerresult)
+        print(random.randint(lebron.agility, 250))
 lebron = character(100, 1, 1, 1, 1, 1, 1, 50)
 
 lebron.shooting
