@@ -13,27 +13,44 @@ class character:
         self.physicals = physicals
         self.money = money
 
-    def levelup():
-        lebron.skillpoints += 25
-        lebron.exp = 0
+    def levelup(self):
+        self.skillpoints += 25
+        self.exp = 0
 
-    def shooting():
-        print(random.randint(lebron.scoring, 250))
+    def takedamage(self, x):
+        self.health -= x
+
+    def shooting(self):
+        playerscore = random.randint(self.scoring, 250)
     
-    def defending():
-        print(random.randint(lebron.defense, 250))
+    def defending(self):
+        playerscore = random.randint(self.defense, 250)
 
-    def analyze():
-        print(random.randint(lebron.physicals, 25))
-        #temporarily buff shooting stat until end of combat
-    def stepback():
-        print(random.randint(lebron.agility, 250))
+    def analyze(self):
+        playerscore = random.randint(self.physicals, 25)
+        #temporarily buff scoring until end of combat
+    def stepback(self):
+        playerscore = random.randint(self.agility, 250)
+
+    def enemychoice(self):
+        enemychoice = random.randint(1,4)
+        if enemychoice == 1:
+            enemyscore = random.randint(self.scoring, 250)
+        if enemychoice == 2:
+            enemyscore = random.randint(self.defense, 250)
+        if enemychoice == 3:
+            enemyscore = random.randint(self.physicals, 25)
+        if enemychoice == 4:
+            enemyscore = random.randint(self.agility, 250)
+
 lebron = character(100, 1, 1, 1, 1, 1, 1, 50)
+trainingdummy = character(100, 0, 0, 25, 25, 25, 25, 0)
+wemby = character(100, 0, 0, 50, 50, 50, 50, 0)
+larrybird = character(100, 0, 0, 100, 100, 100, 100, 0)
+michaeljordan = character(100, 0, 0, 150, 150, 150, 150, 0)
+incombat == False
 
-lebron.shooting
-lebron.defending
-lebron.analyze
-lebron.stepback
+#while incombat == True: 
 
 #1v1 system is RNG based, with the chances being your stat - 250 against theirs
 #ex: scoring = 50, your scoring moves will be generated 50 - 250
