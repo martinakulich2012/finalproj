@@ -48,7 +48,8 @@ trainingdummy = character(100, 0, 0, 25, 25, 25, 25, 0)
 wemby = character(100, 0, 0, 50, 50, 50, 50, 0)
 larrybird = character(100, 0, 0, 100, 100, 100, 100, 0)
 michaeljordan = character(100, 0, 0, 150, 150, 150, 150, 0)
-incombat == False
+
+#incombat == False
 
 #while incombat == True: 
 
