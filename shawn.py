@@ -6,7 +6,7 @@ window.geometry("800x500")
 
 
 #Starting Screen
-enablescreen = True
+enablescreen = False
 if enablescreen == True:
     start = tk.Canvas(window)
     start.pack()
@@ -58,7 +58,55 @@ def battle():
     run.grid(row = 3, column = 3, pady = 25)
 
 def moveshop():
-    move1 = tk.Button(window, )
+    def switch(name):
+        if name == 0:
+            move1.config(text = "Purchased", state = tk.DISABLED)
+        if name == 1:
+            move2.config(text = "Purchased", state = tk.DISABLED)
+        if name == 2:
+            move3.config(text = "Purchased", state = tk.DISABLED)
+        if name == 3:
+            move4.config(text = "Purchased", state = tk.DISABLED)
+        if name == 4:
+            move5.config(text = "Purchased", state = tk.DISABLED)
+        if name == 5:
+            move6.config(text = "Purchased", state = tk.DISABLED)
+        if name == 6:
+            move7.config(text = "Purchased", state = tk.DISABLED)
+        if name == 7:
+            move8.config(text = "Purchased", state = tk.DISABLED)
+        if name == 8:
+            move9.config(text = "Purchased", state = tk.DISABLED)
+                
+        
+
+
+    if True:
+        window.rowconfigure(0, minsize = 100)
+        currency = tk.Label(window, text = "Place Holder")
+        move1 = tk.Button(window, text = "PUT MOVE NAME", width = 20, height = 4, command = lambda: switch(0))
+        move2 = tk.Button(window, text = "PUT MOVE NAME", width = 20, height = 4, command = lambda: switch(1))
+        move3 = tk.Button(window, text = "PUT MOVE NAME", width = 20, height = 4, command = lambda: switch(2))
+        move4 = tk.Button(window, text = "PUT MOVE NAME", width = 20, height = 4, command = lambda: switch(3))
+        move5 = tk.Button(window, text = "PUT MOVE NAME", width = 20, height = 4, command = lambda: switch(4))
+        move6 = tk.Button(window, text = "PUT MOVE NAME", width = 20, height = 4, command = lambda: switch(5))
+        move7 = tk.Button(window, text = "PUT MOVE NAME", width = 20, height = 4, command = lambda: switch(6))
+        move8 = tk.Button(window, text = "PUT MOVE NAME", width = 20, height = 4, command = lambda: switch(7))
+        move9 = tk.Button(window, text = "PUT MOVE NAME", width = 20, height = 4, command = lambda: switch(8))
+        currency.grid(row = 0, column = 2)
+        move1.grid(row = 2, column = 0, pady = 25, padx = 65)
+        move2.grid(row = 2, column = 2, padx = 50)
+        move3.grid(row = 2, column = 4, padx = 50)
+        move4.grid(row = 3, column = 0, pady = 25, padx = 65)
+        move5.grid(row = 3, column = 2, pady = 25, padx = 50)
+        move6.grid(row = 3, column = 4, pady = 25, padx = 50)
+        move7.grid(row = 6, column = 0, pady = 25, padx = 65)
+        move8.grid(row = 6, column = 2, pady = 25, padx = 50)
+        move9.grid(row = 6, column = 4, pady = 25, padx = 50)
+
+
+moveshop()
+
 
 
 
